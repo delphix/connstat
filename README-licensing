@@ -12,7 +12,7 @@ GPL Version 2 - see connstat/LICENSE-GPL-2.0.txt
 This file was derived from linux/net/ipv4/tcp_ipv4.c :
 https://github.com/torvalds/linux/blob/master/net/ipv4/tcp_ipv4.c. 
 It is therefore released under the GPL2 to satisfy the
-requirement that modifications be license with GPL 2 or higher. 
+requirement that modifications be licensed with GPL 2 or higher. 
 
 Apache Version 2.0 - see connstat/LICENSE_APACHE-2.0.txt
 All other source code and files have been authored within Delphix
